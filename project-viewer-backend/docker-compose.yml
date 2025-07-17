@@ -5,7 +5,7 @@ services:
     container_name: project_viewer_postgres
     restart: unless-stopped
     environment:
-      POSTGRES_USER: project_viewer
+      POSTGRES_USER: devuser
       POSTGRES_PASSWORD: devpassword
       POSTGRES_DB: project_viewer_db
     ports:
